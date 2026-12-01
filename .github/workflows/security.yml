@@ -56,7 +56,7 @@ jobs:
           echo "No HIGH/CRITICAL OSV findings (MEDIUM/LOW/unscored reported above, non-blocking)."
       - name: syft sbom artifact
         if: always()
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           path: .
           format: spdx-json
