@@ -1,0 +1,16 @@
+{
+  "app": "FIRST BUCKET STUDIOS",
+  "repo": "first-bucket-studios",
+  "route": "POST /v1/payment_intents",
+  "idempotency_header": "Idempotency-Key",
+  "currency": "usd",
+  "gross_cents": 10000,
+  "after_store_cents": 9800,
+  "after_pay_cents": 9650,
+  "store_fee_bps": 200,
+  "pay_fee_bps": 150,
+  "fee_order": "FOUNDER_FILL",
+  "flag": "DCI_PAY_ENABLED",
+  "flag_default": "off",
+  "network": false
+}
