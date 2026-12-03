@@ -1,0 +1,20 @@
+{
+  "lane": "W14",
+  "repo": "DigitalCurrensy/first-bucket-studios",
+  "verdict": "PREEXISTING",
+  "product_code_patched": false,
+  "wave1_touches_lockfile": false,
+  "main_sha": "ef01f2d4ce29156dc93c4e76d24a42de7cabdc4a",
+  "lockfile": "package-lock.json",
+  "lockfile_git_blob": "c411364fd0e138b9ba3aaebe387038c80ce201d0",
+  "blocking": {
+    "package": "cross-spawn",
+    "version": "7.0.6",
+    "version_line": 4439,
+    "dev_line": 4442,
+    "dev": true,
+    "ids": ["GHSA-ghv9-86vm-4v8m"],
+    "osv_cvss": 9.2,
+    "trivy_block_step": "success"
+  }
+}
