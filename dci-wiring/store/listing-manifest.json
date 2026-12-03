@@ -1,0 +1,9 @@
+{
+  "schema": "dci-apps.listing.v0",
+  "name": "FIRST BUCKET STUDIOS",
+  "repo": "first-bucket-studios",
+  "price_cents": null,
+  "price_reason": "FOUNDER_FILL",
+  "receipt_hook": "dci-wiring/store/receipt-hook.mjs",
+  "submit": false
+}
