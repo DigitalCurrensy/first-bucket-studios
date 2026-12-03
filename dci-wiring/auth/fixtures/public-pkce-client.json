@@ -1,0 +1,17 @@
+{
+  "app": "FIRST BUCKET STUDIOS",
+  "repo": "first-bucket-studios",
+  "client_id": "public-first-bucket-studios",
+  "client_type": "public",
+  "token_endpoint_auth_method": "none",
+  "redirect_uri": "fixture://local/callback",
+  "scope": "openid",
+  "state": "fixture-state",
+  "sample_code": "fixture-code",
+  "sample_access_token": "fixture-token",
+  "token_type": "Bearer",
+  "expires_in": 300,
+  "authorization_endpoint": "fixture://local/authorize",
+  "token_endpoint": "fixture://local/token",
+  "network": false
+}
