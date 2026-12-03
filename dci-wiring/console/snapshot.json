@@ -1,0 +1,8 @@
+{
+  "schema": "dci-console.app-status.v0",
+  "app": "FIRST BUCKET STUDIOS",
+  "repo": "first-bucket-studios",
+  "status": "unread",
+  "read_only": true,
+  "fail_closed": true
+}
