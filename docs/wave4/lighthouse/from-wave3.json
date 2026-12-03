@@ -1,0 +1,29 @@
+{
+  "source": "docs/wave3/lighthouse, not a new run",
+  "mobile_scores": {
+    "performance": 61,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "desktop_scores": {
+    "performance": 90,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "mobile_top5": [
+    "cache-insight",
+    "image-delivery-insight",
+    "label-content-name-mismatch",
+    "lcp-breakdown-insight",
+    "lcp-discovery-insight"
+  ],
+  "desktop_top5": [
+    "cache-insight",
+    "image-delivery-insight",
+    "label-content-name-mismatch",
+    "lcp-breakdown-insight",
+    "lcp-discovery-insight"
+  ]
+}

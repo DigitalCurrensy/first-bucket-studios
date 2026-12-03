@@ -1,0 +1,82 @@
+[
+  {
+    "path": "/*",
+    "label": "baseline, not a founder target",
+    "timings": [
+      {
+        "metric": "first-contentful-paint",
+        "budget": 1879
+      },
+      {
+        "metric": "largest-contentful-paint",
+        "budget": 5941
+      },
+      {
+        "metric": "speed-index",
+        "budget": 2232
+      },
+      {
+        "metric": "interactive",
+        "budget": 6111
+      },
+      {
+        "metric": "total-blocking-time",
+        "budget": 666
+      },
+      {
+        "metric": "cumulative-layout-shift",
+        "budget": 0.038
+      }
+    ],
+    "resourceSizes": [
+      {
+        "resourceType": "total",
+        "budget": 1641
+      },
+      {
+        "resourceType": "script",
+        "budget": 168
+      },
+      {
+        "resourceType": "image",
+        "budget": 1298
+      },
+      {
+        "resourceType": "stylesheet",
+        "budget": 12
+      },
+      {
+        "resourceType": "document",
+        "budget": 13
+      },
+      {
+        "resourceType": "font",
+        "budget": 152
+      },
+      {
+        "resourceType": "other",
+        "budget": 1
+      },
+      {
+        "resourceType": "third-party",
+        "budget": 162
+      }
+    ],
+    "measuredCategoryScores": {
+      "label": "baseline, not a founder target",
+      "source": "docs/wave3/lighthouse category scores, copied, not rounded",
+      "mobile": {
+        "performance": 61,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "desktop": {
+        "performance": 90,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      }
+    }
+  }
+]
